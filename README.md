@@ -36,7 +36,7 @@ Total: **21,470** lines of code across **92** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,215 · **Forks**: 486 · **Open issues**: 25 · **Contributors**: 11
+- **Stars**: 6,217 · **Forks**: 486 · **Open issues**: 25 · **Contributors**: 11
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **21,470** lines of code across **92** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 9 | 3 | 1 | 2 | 12 |
-| last60d | 2026-10-19 | 0 | 9 | 3 | 1 | 2 | 12 |
-| 90d | 2026-09-19 | 0 | 18 | 3 | 2 | 2 | 18 |
-| last180d | 2026-06-21 | 0 | 20 | 3 | 2 | 2 | 24 |
-| 360d | 2025-12-23 | 1 | 28 | 3 | 23 | 2 | 190 |
-| last720d | 2024-12-28 | 1 | 28 | 3 | 23 | 2 | 216 |
+| 30d | 2026-11-19 | 0 | 9 | 3 | 0 | 2 | 12 |
+| last60d | 2026-10-20 | 0 | 9 | 3 | 1 | 2 | 12 |
+| 90d | 2026-09-20 | 0 | 17 | 3 | 1 | 2 | 18 |
+| last180d | 2026-06-22 | 0 | 20 | 3 | 2 | 2 | 24 |
+| 360d | 2025-12-24 | 1 | 28 | 3 | 23 | 2 | 190 |
+| last720d | 2024-12-29 | 1 | 28 | 3 | 23 | 2 | 216 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for claude-scholar lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:28:30Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:18:03Z._
