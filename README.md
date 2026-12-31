@@ -14,13 +14,13 @@ x install claude-scholar
 
 ## Code insight
 
-Total: **24,351** lines of code across **110** files in the top 5 languages.
+Total: **24,706** lines of code across **112** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 10,080 | 351 | 1,646 | 47 |
+| Python | 10,434 | 355 | 1,697 | 49 |
 | Tex | 8,159 | 1,726 | 1,023 | 24 |
-| Sh | 2,648 | 353 | 559 | 17 |
+| Sh | 2,649 | 353 | 559 | 17 |
 | JavaScript | 2,176 | 348 | 289 | 13 |
 | Json | 1,100 | 0 | 0 | 9 |
 
@@ -32,26 +32,26 @@ Total: **24,351** lines of code across **110** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.0` (2026-02-25)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 6,264 · **Forks**: 495 · **Open issues**: 26 · **Contributors**: 16
+- **Stars**: 6,263 · **Forks**: 497 · **Open issues**: 26 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 82 · **Open PRs**: 2 · **Closed issues**: 26 · **Open issues**: 0 · **Commits**: 285
+- **Releases**: 1 · **Merged PRs**: 83 · **Open PRs**: 2 · **Closed issues**: 26 · **Open issues**: 0 · **Commits**: 288
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 54 | 2 | 3 | 0 | 45 |
-| last60d | 2026-10-31 | 0 | 63 | 2 | 4 | 0 | 56 |
-| 90d | 2026-10-01 | 0 | 67 | 2 | 4 | 0 | 60 |
-| last180d | 2026-07-03 | 0 | 74 | 2 | 5 | 0 | 67 |
-| 360d | 2026-01-04 | 1 | 82 | 2 | 26 | 0 | 234 |
-| last720d | 2025-01-09 | 1 | 82 | 2 | 26 | 0 | 285 |
+| 30d | 2026-12-01 | 0 | 55 | 2 | 3 | 0 | 47 |
+| last60d | 2026-11-01 | 0 | 64 | 2 | 4 | 0 | 58 |
+| 90d | 2026-10-02 | 0 | 68 | 2 | 4 | 0 | 62 |
+| last180d | 2026-07-04 | 0 | 75 | 2 | 5 | 0 | 69 |
+| 360d | 2026-01-05 | 1 | 83 | 2 | 26 | 0 | 236 |
+| last720d | 2025-01-10 | 1 | 83 | 2 | 26 | 0 | 288 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for claude-scholar lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:36:13Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:29:58Z._
